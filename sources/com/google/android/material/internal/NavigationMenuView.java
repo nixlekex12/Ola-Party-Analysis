@@ -1,0 +1,34 @@
+package com.google.android.material.internal;
+
+import android.content.Context;
+import android.util.AttributeSet;
+import androidx.annotation.RestrictTo;
+import androidx.appcompat.view.menu.f;
+import androidx.appcompat.view.menu.m;
+import androidx.recyclerview.widget.LinearLayoutManager;
+import androidx.recyclerview.widget.RecyclerView;
+
+/* JADX INFO: loaded from: classes3.dex */
+@RestrictTo
+public class NavigationMenuView extends RecyclerView implements m {
+    public NavigationMenuView(Context r2) {
+        this(r2, null);
+    }
+
+    public NavigationMenuView(Context r2, AttributeSet r3) {
+        this(r2, r3, 0);
+    }
+
+    public NavigationMenuView(Context r2, AttributeSet r3, int r4) {
+        super(r2, r3, r4);
+        setLayoutManager(new LinearLayoutManager(r2, 1, false));
+    }
+
+    public int getWindowAnimations() {
+        return 0;
+    }
+
+    @Override // androidx.appcompat.view.menu.m
+    public void initialize(f r1) {
+    }
+}

@@ -1,0 +1,12 @@
+package com.google.android.gms.internal.ads;
+
+/* JADX INFO: loaded from: classes3.dex */
+public final class zzhja extends zzhbi implements zzhdf {
+    private zzhja() {
+        throw null;
+    }
+
+    /* synthetic */ zzhja(zzhfr r1) {
+        super(zzhjb.zzc());
+    }
+}

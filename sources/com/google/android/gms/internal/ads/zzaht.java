@@ -1,0 +1,85 @@
+package com.google.android.gms.internal.ads;
+
+import android.os.Parcel;
+import android.os.Parcelable;
+import androidx.annotation.Nullable;
+
+/* JADX INFO: loaded from: classes3.dex */
+public final class zzaht extends zzahr {
+    public static final Parcelable.Creator<zzaht> CREATOR = null;
+    public final String zza;
+    public final String zzb;
+    public final String zzc;
+
+    static {
+        CREATOR = new zzahs();
+    }
+
+    zzaht(Parcel r3) {
+        super("----");
+        String r0 = r3.readString();
+        int r1 = zzgd.zza;
+        this.zza = r0;
+        this.zzb = r3.readString();
+        this.zzc = r3.readString();
+    }
+
+    public zzaht(String r2, String r3, String r4) {
+        super("----");
+        this.zza = r2;
+        this.zzb = r3;
+        this.zzc = r4;
+    }
+
+    public final boolean equals(@Nullable Object r5) {
+        if (this != r5) goto L6;
+        return true;
+    L6:
+        if (r5 != null) goto L8;
+    L17:
+        return false;
+    L8:
+        if (zzaht.class != r5.getClass()) goto L17;
+        zzaht r6 = (zzaht) r5;
+        if (zzgd.zzG(this.zzb, r6.zzb) == false) goto L17;
+        if (zzgd.zzG(this.zza, r6.zza) == false) goto L17;
+        if (zzgd.zzG(this.zzc, r6.zzc) == false) goto L17;
+        return true;
+    }
+
+    public final int hashCode() {
+        String r0 = this.zza;
+        int r1 = 0;
+        if (r0 == null) goto L5;
+        int r2 = r0.hashCode();
+    L6:
+        String r3 = this.zzb;
+        if (r3 == null) goto L9;
+        int r4 = r3.hashCode();
+    L10:
+        int r5 = r2 + 527;
+        String r6 = this.zzc;
+        if (r6 == null) goto L14;
+        r1 = r6.hashCode();
+    L14:
+        return (((r5 * 31) + r4) * 31) + r1;
+    L9:
+        r4 = 0;
+        goto L10
+    L5:
+        r2 = 0;
+        goto L6
+    }
+
+    @Override // com.google.android.gms.internal.ads.zzahr
+    public final String toString() {
+        return this.zzf + ": domain=" + this.zza + ", description=" + this.zzb;
+    }
+
+    @Override // android.os.Parcelable
+    public final void writeToParcel(Parcel r1, int r2) {
+        r1.writeString(this.zzf);
+        r1.writeString(this.zza);
+        r1.writeString(this.zzc);
+    }
+}

@@ -1,0 +1,16 @@
+package com.google.android.gms.fido.fido2.api.common;
+
+import android.net.Uri;
+import androidx.annotation.NonNull;
+
+/* JADX INFO: loaded from: classes2.dex */
+public abstract class BrowserRequestOptions extends RequestOptions {
+    public BrowserRequestOptions() {
+    }
+
+    @NonNull
+    public abstract byte[] getClientDataHash();
+
+    @NonNull
+    public abstract Uri getOrigin();
+}

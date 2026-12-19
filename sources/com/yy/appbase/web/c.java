@@ -1,0 +1,115 @@
+package com.yy.appbase.web;
+
+import com.yy.webservice.event.JsMethod;
+
+/* JADX INFO: loaded from: classes5.dex */
+public interface c {
+    public static final JsMethod A = null;
+    public static final JsMethod B = null;
+    public static final JsMethod C = null;
+    public static final JsMethod D = null;
+    public static final JsMethod E = null;
+    public static final JsMethod F = null;
+    public static final JsMethod G = null;
+    public static final JsMethod H = null;
+    public static final JsMethod I = null;
+
+    /* JADX INFO: renamed from: J, reason: collision with root package name */
+    public static final JsMethod f886J = null;
+    public static final JsMethod K = null;
+    public static final JsMethod L = null;
+    public static final JsMethod M = null;
+    public static final JsMethod N = null;
+    public static final JsMethod O = null;
+    public static final JsMethod P = null;
+    public static final JsMethod Q = null;
+    public static final JsMethod R = null;
+    public static final JsMethod S = null;
+    public static final JsMethod T = null;
+    public static final JsMethod U = null;
+    public static final JsMethod V = null;
+    public static final JsMethod W = null;
+    public static final JsMethod X = null;
+    public static final JsMethod Y = null;
+    public static final JsMethod.Builder a = null;
+    public static final JsMethod b = null;
+    public static final JsMethod c = null;
+    public static final JsMethod d = null;
+    public static final JsMethod e = null;
+    public static final JsMethod f = null;
+    public static final JsMethod g = null;
+    public static final JsMethod h = null;
+    public static final JsMethod i = null;
+    public static final JsMethod j = null;
+    public static final JsMethod k = null;
+    public static final JsMethod l = null;
+    public static final JsMethod m = null;
+    public static final JsMethod n = null;
+    public static final JsMethod o = null;
+    public static final JsMethod p = null;
+    public static final JsMethod q = null;
+    public static final JsMethod r = null;
+    public static final JsMethod s = null;
+    public static final JsMethod t = null;
+    public static final JsMethod u = null;
+    public static final JsMethod v = null;
+    public static final JsMethod w = null;
+    public static final JsMethod x = null;
+    public static final JsMethod y = null;
+    public static final JsMethod z = null;
+
+    static {
+        JsMethod.Builder r0 = JsMethod.newBuilder("base");
+        a = r0;
+        b = r0.build("getHdid");
+        c = r0.build("getDeviceModel");
+        d = r0.build("getAppVersion");
+        e = r0.build("setLocalStorage");
+        f = r0.build("getLocalStorage");
+        g = r0.build("sendSocketData");
+        h = r0.build("startGame");
+        i = r0.build("downloadGame");
+        j = r0.build("startMatchedGame");
+        k = r0.build("isGameInstalled");
+        l = r0.build("share");
+        m = r0.build("jumpUri");
+        n = r0.build("innerShare");
+        o = r0.build("openProfile");
+        p = r0.build("webViewLoadTime");
+        q = r0.build("logDebug");
+        r = r0.build("logInfo");
+        s = r0.build("logError");
+        t = r0.build("checkWebZipUpdate");
+        u = r0.build("nativeFetch");
+        v = r0.build("selectedPhoneNum");
+        w = r0.build("addFriend");
+        x = r0.build("saveImage");
+        y = r0.build("addWhatsAppStickers");
+        z = r0.build("openScan");
+        A = r0.build("isUserGuest");
+        B = r0.build("setWebId");
+        C = r0.build("notifyOtherWeb");
+        D = r0.build("registerNotify");
+        E = r0.build("unregisterNotify");
+        F = r0.build("getLoadStats");
+        G = r0.build("getAbConfig");
+        H = r0.build("reportAb");
+        I = r0.build("requestLocationPermission");
+        f886J = r0.build("submitFeedback");
+        K = r0.build("stat");
+        L = r0.build("cdn");
+        M = r0.build("addRecentPlayItem");
+        N = r0.build("reportTrack");
+        O = r0.build("reportThirdEvent");
+        P = r0.build("notificationCheck");
+        Q = r0.build("openNotification");
+        R = r0.build("getUserLabel");
+        S = r0.build("deleteFriend");
+        T = r0.build("getUserInfo");
+        U = r0.build("checkAppUsagePermission");
+        V = r0.build("requestAppUsagePermission");
+        W = r0.build("getUserGameProfile");
+        X = r0.build("vibrate");
+        Y = r0.build("logout");
+    }
+}

@@ -1,0 +1,35 @@
+package com.bytedance.sdk.component.adexpress.dynamic.interact;
+
+import android.content.Context;
+import android.view.ViewGroup;
+import android.widget.FrameLayout;
+import com.bytedance.sdk.component.adexpress.dynamic.dynamicview.DynamicBaseWidget;
+import com.bytedance.sdk.component.adexpress.widget.HandLongPressView;
+
+/* JADX INFO: loaded from: classes.dex */
+public class kj implements so {
+    private HandLongPressView pvs;
+
+    public kj(Context r3, DynamicBaseWidget r4, com.bytedance.sdk.component.adexpress.dynamic.vG.yiw r5) {
+        this.pvs = new HandLongPressView(r3);
+        FrameLayout.LayoutParams r6 = new FrameLayout.LayoutParams((int) com.bytedance.sdk.component.adexpress.Jd.yiw.pvs(r3, 180.0f), (int) com.bytedance.sdk.component.adexpress.Jd.yiw.pvs(r3, 180.0f));
+        r6.gravity = 17;
+        this.pvs.setLayoutParams(r6);
+        this.pvs.setGuideText(r5.cnN());
+    }
+
+    @Override // com.bytedance.sdk.component.adexpress.dynamic.interact.so
+    public void icD() {
+        this.pvs.icD();
+    }
+
+    @Override // com.bytedance.sdk.component.adexpress.dynamic.interact.so
+    public void pvs() {
+        this.pvs.pvs();
+    }
+
+    @Override // com.bytedance.sdk.component.adexpress.dynamic.interact.so
+    public ViewGroup vG() {
+        return this.pvs;
+    }
+}

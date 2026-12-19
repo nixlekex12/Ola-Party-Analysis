@@ -1,0 +1,37 @@
+package com.google.android.gms.internal.ads;
+
+import android.os.IBinder;
+import android.os.IInterface;
+import android.os.Parcel;
+import android.os.RemoteException;
+import com.google.android.gms.dynamic.IObjectWrapper;
+
+/* JADX INFO: loaded from: classes3.dex */
+public final class zzcbh extends zzbad implements zzcbj {
+    zzcbh(IBinder r2) {
+        super(r2, "com.google.android.gms.ads.internal.signals.ISignalGeneratorCreator");
+    }
+
+    @Override // com.google.android.gms.internal.ads.zzcbj
+    public final zzcbg zze(IObjectWrapper r2, zzbrf r3, int r4) throws RemoteException {
+        Parcel r5 = zza();
+        zzbaf.zzf(r5, r2);
+        zzbaf.zzf(r5, r3);
+        r5.writeInt(241806000);
+        Parcel r6 = zzdb(2, r5);
+        IBinder r7 = r6.readStrongBinder();
+        if (r7 != null) goto L5;
+        zzcbg r8 = null;
+    L9:
+        r6.recycle();
+        return r8;
+    L5:
+        IInterface r9 = r7.queryLocalInterface("com.google.android.gms.ads.internal.signals.ISignalGenerator");
+        if ((r9 instanceof zzcbg) == false) goto L8;
+        r8 = (zzcbg) r9;
+        goto L9
+    L8:
+        r8 = new zzcbe(r7);
+        goto L9
+    }
+}

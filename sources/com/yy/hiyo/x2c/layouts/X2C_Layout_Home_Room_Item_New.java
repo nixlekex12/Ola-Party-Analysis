@@ -1,0 +1,162 @@
+package com.yy.hiyo.x2c.layouts;
+
+import android.content.Context;
+import android.content.res.Resources;
+import android.graphics.Color;
+import android.graphics.Typeface;
+import android.util.TypedValue;
+import android.view.View;
+import android.view.ViewGroup;
+import android.widget.FrameLayout;
+import android.widget.RelativeLayout;
+import com.live.party.R;
+import com.yy.appbase.widget.SweepAnimLayout;
+import com.yy.base.imageloader.view.RecycleImageView;
+import com.yy.base.memoryrecycle.views.YYTextView;
+import com.yy.base.memoryrecycle.views.YYView;
+import com.yy.hiyo.gamelist.home.adapter.item.room.RoomItemViewNew;
+import com.yy.hiyo.x2c.IViewGenerator;
+import com.yy.weight.YYPlaceHolderView;
+import com.yy.weight.bubble.BubbleFrameLayout;
+import com.yy.weight.image.CircleImageView;
+
+/* JADX INFO: loaded from: classes9.dex */
+public class X2C_Layout_Home_Room_Item_New implements IViewGenerator {
+    public X2C_Layout_Home_Room_Item_New() {
+    }
+
+    @Override // com.yy.hiyo.x2c.IViewGenerator
+    public View createView(Context r17, ViewGroup r18) {
+        Resources r1 = r17.getResources();
+        RoomItemViewNew r2 = (RoomItemViewNew) r18;
+        ViewGroup.MarginLayoutParams r3 = new ViewGroup.MarginLayoutParams(-1, (int) TypedValue.applyDimension(1, 160.0f, r1.getDisplayMetrics()));
+        r3.bottomMargin = (int) TypedValue.applyDimension(1, 10.0f, r1.getDisplayMetrics());
+        r2.setLayoutParams(r3);
+        View r4 = new YYView(r17);
+        RelativeLayout.LayoutParams r5 = new RelativeLayout.LayoutParams(-1, (int) TypedValue.applyDimension(1, 70.0f, r1.getDisplayMetrics()));
+        r5.addRule(12, -1);
+        r4.setBackgroundResource(R.drawable.bottom_shadow);
+        r4.setLayoutParams(r5);
+        r2.addView(r4);
+        BubbleFrameLayout r6 = new BubbleFrameLayout(r17);
+        RelativeLayout.LayoutParams r7 = new RelativeLayout.LayoutParams(-1, (int) TypedValue.applyDimension(1, 107.0f, r1.getDisplayMetrics()));
+        r6.setId(R.id.viewCard);
+        r7.setMarginStart((int) TypedValue.applyDimension(1, 3.5f, r1.getDisplayMetrics()));
+        r7.setMarginEnd((int) TypedValue.applyDimension(1, 3.5f, r1.getDisplayMetrics()));
+        r6.setArrowDirection(4);
+        r6.setArrowHeight((int) TypedValue.applyDimension(1, 6.0f, r1.getDisplayMetrics()));
+        r6.setArrowPosPolicy(0);
+        r6.setArrowTo(R.id.ivAvatar);
+        r6.setArrowWidth((int) TypedValue.applyDimension(1, 16.0f, r1.getDisplayMetrics()));
+        r6.setFillColor(Color.parseColor("#ff9c45"));
+        r6.hc((int) TypedValue.applyDimension(1, 30.0f, r1.getDisplayMetrics()), (int) TypedValue.applyDimension(1, 10.0f, r1.getDisplayMetrics()), 0.0f, 0.0f);
+        r6.setLayoutParams(r7);
+        r2.addView(r6);
+        YYTextView r8 = new YYTextView(r17);
+        RelativeLayout.LayoutParams r9 = new RelativeLayout.LayoutParams(-1, -2);
+        r8.setId(R.id.tvName);
+        r9.addRule(6, R.id.viewCard);
+        r9.addRule(8, R.id.viewCard);
+        r9.setMarginStart((int) TypedValue.applyDimension(1, 18.0f, r1.getDisplayMetrics()));
+        r9.setMarginEnd((int) TypedValue.applyDimension(1, 11.0f, r1.getDisplayMetrics()));
+        r8.setGravity(16);
+        r8.setMaxLines(2);
+        r8.setTextColor(r1.getColor(R.color.white));
+        r8.setTextSize(2, 16.0f);
+        r8.setTypeface(Typeface.DEFAULT_BOLD);
+        r8.setLayoutParams(r9);
+        r2.addView(r8);
+        SweepAnimLayout r10 = new SweepAnimLayout(r17);
+        RelativeLayout.LayoutParams r11 = new RelativeLayout.LayoutParams(-2, (int) TypedValue.applyDimension(1, 20.0f, r1.getDisplayMetrics()));
+        r10.setId(R.id.sweepAnimView);
+        r11.addRule(21, -1);
+        r11.topMargin = (int) TypedValue.applyDimension(1, 10.0f, r1.getDisplayMetrics());
+        r11.setMarginEnd((int) TypedValue.applyDimension(1, 10.0f, r1.getDisplayMetrics()));
+        r10.setVisibility(8);
+        r10.setImageHeight((int) TypedValue.applyDimension(1, 20.0f, r1.getDisplayMetrics()));
+        r10.setImageSrc(R.drawable.ic_follow_tag_sweep);
+        r10.setImageWidth((int) TypedValue.applyDimension(1, 36.0f, r1.getDisplayMetrics()));
+        r10.setLayoutRadius((int) TypedValue.applyDimension(1, 10.0f, r1.getDisplayMetrics()));
+        r10.setLayoutParams(r11);
+        r2.addView(r10);
+        YYTextView r12 = new YYTextView(r17);
+        FrameLayout.LayoutParams r13 = new FrameLayout.LayoutParams(-2, (int) TypedValue.applyDimension(1, 20.0f, r1.getDisplayMetrics()));
+        r12.setBackgroundResource(R.drawable.shape_follow_tag_bg);
+        r12.setCompoundDrawablesRelativeWithIntrinsicBounds(R.drawable.icon_voice_room_entrance_notice, 0, 0, 0);
+        r12.setCompoundDrawablePadding((int) TypedValue.applyDimension(1, 5.0f, r1.getDisplayMetrics()));
+        r12.setGravity(16);
+        r12.setText(R.string.short_tips_followed);
+        r12.setTextColor(Color.parseColor("#feae10"));
+        r12.setTextSize(2, 12.0f);
+        r12.setLayoutParams(r13);
+        r10.addView(r12);
+        r12.setPaddingRelative((int) TypedValue.applyDimension(1, 8.0f, r1.getDisplayMetrics()), 0, (int) TypedValue.applyDimension(1, 10.0f, r1.getDisplayMetrics()), 0);
+        View r14 = new YYPlaceHolderView(r17);
+        RelativeLayout.LayoutParams r15 = new RelativeLayout.LayoutParams(-2, (int) TypedValue.applyDimension(1, 20.0f, r1.getDisplayMetrics()));
+        r14.setId(R.id.tagHolder);
+        r15.addRule(19, R.id.viewCard);
+        r15.topMargin = (int) TypedValue.applyDimension(1, 10.0f, r1.getDisplayMetrics());
+        r15.setMarginEnd((int) TypedValue.applyDimension(1, 10.0f, r1.getDisplayMetrics()));
+        r14.setLayoutParams(r15);
+        r2.addView(r14);
+        YYTextView r16 = new YYTextView(r17);
+        RelativeLayout.LayoutParams r19 = new RelativeLayout.LayoutParams(-2, (int) TypedValue.applyDimension(1, 20.0f, r1.getDisplayMetrics()));
+        r16.setId(R.id.tvTopRightExtra);
+        r19.addRule(21, -1);
+        r19.topMargin = (int) TypedValue.applyDimension(1, 10.0f, r1.getDisplayMetrics());
+        r19.setMarginEnd((int) TypedValue.applyDimension(1, 10.0f, r1.getDisplayMetrics()));
+        r16.setBackgroundResource(R.drawable.shape_rect_33ffffff_radius_10);
+        r16.setCompoundDrawablePadding((int) TypedValue.applyDimension(1, 3.0f, r1.getDisplayMetrics()));
+        r16.setGravity(16);
+        r16.setTextColor(r1.getColor(R.color.white));
+        r16.setTextSize(2, 13.0f);
+        r16.setVisibility(8);
+        r16.setLayoutParams(r19);
+        r2.addView(r16);
+        r16.setPaddingRelative((int) TypedValue.applyDimension(1, 6.0f, r1.getDisplayMetrics()), 0, (int) TypedValue.applyDimension(1, 8.0f, r1.getDisplayMetrics()), 0);
+        YYTextView r20 = new YYTextView(r17);
+        RelativeLayout.LayoutParams r21 = new RelativeLayout.LayoutParams(-2, -2);
+        r20.setId(R.id.tvOnlineCount);
+        r21.addRule(18, R.id.ivAvatar);
+        r21.addRule(6, R.id.ivAvatar);
+        r21.addRule(8, R.id.ivAvatar);
+        r21.setMarginStart((int) TypedValue.applyDimension(1, 34.0f, r1.getDisplayMetrics()));
+        r21.topMargin = (int) TypedValue.applyDimension(1, 6.0f, r1.getDisplayMetrics());
+        r21.bottomMargin = (int) TypedValue.applyDimension(1, 6.0f, r1.getDisplayMetrics());
+        r20.setBackgroundResource(R.drawable.shape_rect_radius_15);
+        r20.setCompoundDrawablesRelativeWithIntrinsicBounds(R.drawable.ic_channel_list_channel_member, 0, 0, 0);
+        r20.setCompoundDrawablePadding((int) TypedValue.applyDimension(1, 3.0f, r1.getDisplayMetrics()));
+        r20.setGravity(16);
+        r20.setTextColor(r1.getColor(R.color.white));
+        r20.setTextSize(2, 14.0f);
+        r20.setTypeface(Typeface.DEFAULT_BOLD);
+        r20.setLayoutParams(r21);
+        r2.addView(r20);
+        r20.setPaddingRelative((int) TypedValue.applyDimension(1, 10.0f, r1.getDisplayMetrics()), 0, (int) TypedValue.applyDimension(1, 10.0f, r1.getDisplayMetrics()), 0);
+        CircleImageView r22 = new CircleImageView(r17);
+        RelativeLayout.LayoutParams r23 = new RelativeLayout.LayoutParams((int) TypedValue.applyDimension(1, 42.0f, r1.getDisplayMetrics()), (int) TypedValue.applyDimension(1, 42.0f, r1.getDisplayMetrics()));
+        r22.setId(R.id.ivAvatar);
+        r23.addRule(3, R.id.viewCard);
+        r23.setMarginStart((int) TypedValue.applyDimension(1, 7.0f, r1.getDisplayMetrics()));
+        r23.topMargin = (int) TypedValue.applyDimension(1, 1.0f, r1.getDisplayMetrics());
+        r22.setBorderColor(r1.getColor(R.color.white));
+        r22.setBorderWidth((int) TypedValue.applyDimension(1, 3.0f, r1.getDisplayMetrics()));
+        r22.setLayoutParams(r23);
+        r2.addView(r22);
+        View r24 = new RecycleImageView(r17);
+        RelativeLayout.LayoutParams r0 = new RelativeLayout.LayoutParams((int) TypedValue.applyDimension(1, 35.0f, r1.getDisplayMetrics()), (int) TypedValue.applyDimension(1, 35.0f, r1.getDisplayMetrics()));
+        r24.setId(R.id.ivTag);
+        r0.addRule(21, -1);
+        r0.addRule(12, -1);
+        r24.setRotationY(r1.getInteger(R.integer.locale_rotate_icon));
+        r24.setVisibility(8);
+        r24.setLayoutParams(r0);
+        r2.addView(r24);
+        return r2;
+    }
+
+    @Override // com.yy.hiyo.x2c.IViewGenerator
+    public boolean needAboveAPI21() {
+        return false;
+    }
+}

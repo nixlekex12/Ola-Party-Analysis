@@ -1,0 +1,19 @@
+package kotlin.jvm;
+
+import java.lang.annotation.Documented;
+import java.lang.annotation.Retention;
+import java.lang.annotation.RetentionPolicy;
+import java.lang.annotation.Target;
+import kotlin.SinceKotlin;
+import kotlin.annotation.MustBeDocumented;
+
+/* JADX INFO: loaded from: classes10.dex */
+@Target({})
+@SinceKotlin
+@kotlin.annotation.Target
+@Retention(RetentionPolicy.SOURCE)
+@kotlin.annotation.Retention
+@MustBeDocumented
+@Documented
+public @interface JvmPackageName {
+}

@@ -1,0 +1,103 @@
+package net.ihago.room.api.rrec;
+
+import android.os.Parcelable;
+import com.squareup.wire.AndroidMessage;
+import com.squareup.wire.Message;
+import com.squareup.wire.ProtoAdapter;
+import com.squareup.wire.WireField;
+import com.squareup.wire.internal.Internal;
+import java.util.List;
+import okio.ByteString;
+
+/* JADX INFO: loaded from: classes11.dex */
+public final class GetAllRoomsRes extends AndroidMessage<GetAllRoomsRes, Builder> {
+    public static final ProtoAdapter<GetAllRoomsRes> ADAPTER = null;
+    public static final Parcelable.Creator<GetAllRoomsRes> CREATOR = null;
+    private static final long serialVersionUID = 0;
+    private boolean __isDefaultInstance;
+
+    @WireField(adapter = "com.squareup.wire.ProtoAdapter#STRING", label = WireField.Label.REPEATED, tag = 1)
+    public final List<String> rids;
+
+    public static final class Builder extends Message.Builder<GetAllRoomsRes, Builder> {
+        public List<String> rids;
+
+        public Builder() {
+            this.rids = Internal.newMutableList();
+        }
+
+        @Override // com.squareup.wire.Message.Builder
+        public /* bridge */ /* synthetic */ Message build() {
+            return build();
+        }
+
+        @Override // com.squareup.wire.Message.Builder
+        public GetAllRoomsRes build() {
+            return new GetAllRoomsRes(this.rids, super.buildUnknownFields());
+        }
+
+        public Builder rids(List<String> r1) {
+            Internal.checkElementsNotNull(r1);
+            this.rids = r1;
+            return this;
+        }
+    }
+
+    static {
+        ProtoAdapter<GetAllRoomsRes> r0 = ProtoAdapter.newMessageAdapter(GetAllRoomsRes.class);
+        ADAPTER = r0;
+        CREATOR = AndroidMessage.newCreator(r0);
+    }
+
+    public GetAllRoomsRes(List<String> r2) {
+        this(r2, ByteString.EMPTY);
+    }
+
+    public GetAllRoomsRes(List<String> r2, ByteString r3) {
+        super(ADAPTER, r3);
+        this.rids = Internal.immutableCopyOf("rids", r2);
+    }
+
+    public final boolean __isDefaultInstance() {
+        return this.__isDefaultInstance;
+    }
+
+    public boolean equals(Object r5) {
+        if (r5 != this) goto L6;
+        return true;
+    L6:
+        if ((r5 instanceof GetAllRoomsRes) == true) goto L8;
+        return false;
+    L8:
+        GetAllRoomsRes r6 = (GetAllRoomsRes) r5;
+        if (unknownFields().equals(r6.unknownFields()) == true) goto L11;
+    L13:
+        return false;
+    L11:
+        if (this.rids.equals(r6.rids) == false) goto L13;
+        return true;
+    }
+
+    public int hashCode() {
+        int r0 = this.hashCode;
+        if (r0 != 0) goto L6;
+        int r1 = (unknownFields().hashCode() * 37) + this.rids.hashCode();
+        this.hashCode = r1;
+        return r1;
+    L6:
+        return r0;
+    }
+
+    @Override // com.squareup.wire.Message
+    public /* bridge */ /* synthetic */ Message.Builder newBuilder() {
+        return newBuilder();
+    }
+
+    @Override // com.squareup.wire.Message
+    public Builder newBuilder() {
+        Builder r0 = new Builder();
+        r0.rids = Internal.copyOf(this.rids);
+        r0.addUnknownFields(unknownFields());
+        return r0;
+    }
+}

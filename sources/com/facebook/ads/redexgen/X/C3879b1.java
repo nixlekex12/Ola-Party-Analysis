@@ -1,0 +1,15 @@
+package com.facebook.ads.redexgen.X;
+
+import org.json.JSONObject;
+
+/* JADX INFO: renamed from: com.facebook.ads.redexgen.X.b1, reason: case insensitive filesystem */
+/* JADX INFO: loaded from: assets/audience_network.dex */
+public class C3879b1 implements C1S {
+    public C3879b1() {
+    }
+
+    @Override // com.facebook.ads.redexgen.X.C1S
+    public final void A3N(C1G r1, JSONObject r2) {
+        r1.A0J(r2);
+    }
+}

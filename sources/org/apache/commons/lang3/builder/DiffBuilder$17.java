@@ -1,0 +1,25 @@
+package org.apache.commons.lang3.builder;
+
+/* JADX INFO: loaded from: classes10.dex */
+class DiffBuilder$17 extends Diff<Object> {
+    private static final long serialVersionUID = 1;
+    final /* synthetic */ b this$0;
+    final /* synthetic */ Object val$lhs;
+    final /* synthetic */ Object val$rhs;
+
+    DiffBuilder$17(b r1, String r2, Object r3, Object r4) {
+        this.val$lhs = r3;
+        this.val$rhs = r4;
+        super(r2);
+    }
+
+    @Override // org.apache.commons.lang3.tuple.Pair
+    public Object getLeft() {
+        return this.val$lhs;
+    }
+
+    @Override // org.apache.commons.lang3.tuple.Pair
+    public Object getRight() {
+        return this.val$rhs;
+    }
+}

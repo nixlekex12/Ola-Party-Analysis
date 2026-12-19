@@ -1,0 +1,11 @@
+package androidx.core.view;
+
+import android.graphics.Insets;
+import android.view.WindowInsets;
+
+/* JADX INFO: loaded from: classes.dex */
+public final /* synthetic */ class r3 {
+    public static /* bridge */ /* synthetic */ Insets a(WindowInsets r0) {
+        return r0.getSystemGestureInsets();
+    }
+}

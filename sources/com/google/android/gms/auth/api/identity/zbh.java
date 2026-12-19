@@ -1,0 +1,19 @@
+package com.google.android.gms.auth.api.identity;
+
+import androidx.annotation.Nullable;
+import com.google.android.gms.common.api.Api;
+import com.google.android.gms.common.internal.Objects;
+
+/* JADX INFO: loaded from: classes2.dex */
+public final class zbh implements Api.ApiOptions.Optional {
+    public zbh() {
+    }
+
+    public final boolean equals(@Nullable Object r1) {
+        return r1 instanceof zbh;
+    }
+
+    public final int hashCode() {
+        return Objects.hashCode(new Object[]{zbh.class});
+    }
+}

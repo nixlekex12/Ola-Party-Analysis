@@ -1,0 +1,13 @@
+package org.conscrypt;
+
+/* JADX INFO: loaded from: classes12.dex */
+public final class BuildConfig {
+
+    @Deprecated
+    public static final String APPLICATION_ID = "org.conscrypt";
+    public static final int VERSION_CODE = 1;
+    public static final String VERSION_NAME = "2.5.1";
+
+    public BuildConfig() {
+    }
+}

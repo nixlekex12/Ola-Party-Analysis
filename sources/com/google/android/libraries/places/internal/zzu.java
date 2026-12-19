@@ -1,0 +1,43 @@
+package com.google.android.libraries.places.internal;
+
+/* JADX INFO: loaded from: classes3.dex */
+public final class zzu extends zzafz implements zzahi {
+    private static final zzu zzb = null;
+    private int zzd;
+    private zzaa zze;
+
+    static {
+        zzu r0 = new zzu();
+        zzb = r0;
+        zzafz.zzI(zzu.class, r0);
+    }
+
+    private zzu() {
+    }
+
+    static /* synthetic */ zzu zza() {
+        return zzb;
+    }
+
+    @Override // com.google.android.libraries.places.internal.zzafz
+    protected final Object zzb(int r2, Object r3, Object r4) {
+        int r5 = r2 - 1;
+        if (r5 == 0) goto L22;
+        if (r5 == 2) goto L20;
+        if (r5 == 3) goto L18;
+        zza r6 = null;
+        if (r5 == 4) goto L16;
+        if (r5 == 5) goto L14;
+        return null;
+    L14:
+        return zzb;
+    L16:
+        return new zzt(r6);
+    L18:
+        return new zzu();
+    L20:
+        return zzafz.zzF(zzb, "\u0001\u0001\u0000\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0001ဉ\u0000", new Object[]{"zzd", "zze"});
+    L22:
+        return (byte) 1;
+    }
+}

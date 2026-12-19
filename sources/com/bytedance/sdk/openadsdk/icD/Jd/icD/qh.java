@@ -1,0 +1,27 @@
+package com.bytedance.sdk.openadsdk.icD.Jd.icD;
+
+import org.json.JSONObject;
+
+/* JADX INFO: loaded from: classes2.dex */
+public class qh implements vG {
+    private final long icD;
+    private final String pvs;
+
+    public qh(String r1, long r2) {
+        this.pvs = r1;
+        this.icD = r2;
+    }
+
+    @Override // com.bytedance.sdk.openadsdk.icD.Jd.icD.vG
+    public void pvs(JSONObject r4) {
+        if (r4 != null) goto L9;
+        return;
+    L9:
+        r4.put("preload_url", this.pvs);     // Catch: Throwable -> L6
+        r4.put("preload_size", this.icD);     // Catch: Throwable -> L6
+        return;
+    L6:
+        th = move-exception;
+        com.bytedance.sdk.component.utils.Ju.pvs("LoadVideoStartModel", th.getMessage());
+    }
+}

@@ -1,0 +1,59 @@
+package net.ihago.uinfo.api.uinfo;
+
+import com.squareup.wire.ProtoAdapter;
+import com.squareup.wire.WireEnum;
+
+/* JADX INFO: loaded from: classes11.dex */
+public final enum ESexType extends Enum<ESexType> implements WireEnum {
+    private static final /* synthetic */ ESexType[] $VALUES = null;
+    public static final ProtoAdapter<ESexType> ADAPTER = null;
+    public static final ESexType ESTFemale = null;
+    public static final ESexType ESTMale = null;
+    public static final ESexType ESTUnknown = null;
+    public static final ESexType UNRECOGNIZED = null;
+    private final int value;
+
+    static {
+        ESexType r0 = new ESexType("ESTFemale", 0, 0);
+        ESTFemale = r0;
+        ESexType r1 = new ESexType("ESTMale", 1, 1);
+        ESTMale = r1;
+        ESexType r3 = new ESexType("ESTUnknown", 2, 3);
+        ESTUnknown = r3;
+        ESexType r5 = new ESexType("UNRECOGNIZED", 3, -1);
+        UNRECOGNIZED = r5;
+        $VALUES = new ESexType[]{r0, r1, r3, r5};
+        ADAPTER = ProtoAdapter.newEnumAdapter(ESexType.class);
+    }
+
+    private ESexType(String r1, int r2, int r3) {
+        super(r1, r2);
+        this.value = r3;
+    }
+
+    public static ESexType fromValue(int r1) {
+        if (r1 == 0) goto L14;
+        if (r1 == 1) goto L12;
+        if (r1 == 3) goto L10;
+        return UNRECOGNIZED;
+    L10:
+        return ESTUnknown;
+    L12:
+        return ESTMale;
+    L14:
+        return ESTFemale;
+    }
+
+    public static ESexType valueOf(String r1) {
+        return (ESexType) Enum.valueOf(ESexType.class, r1);
+    }
+
+    public static ESexType[] values() {
+        return (ESexType[]) $VALUES.clone();
+    }
+
+    @Override // com.squareup.wire.WireEnum
+    public int getValue() {
+        return this.value;
+    }
+}

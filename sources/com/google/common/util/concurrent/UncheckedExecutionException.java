@@ -1,0 +1,26 @@
+package com.google.common.util.concurrent;
+
+import com.google.common.annotations.GwtCompatible;
+import javax.annotation.CheckForNull;
+
+/* JADX INFO: loaded from: classes2.dex */
+@ElementTypesAreNonnullByDefault
+@GwtCompatible
+public class UncheckedExecutionException extends RuntimeException {
+    private static final long serialVersionUID = 0;
+
+    protected UncheckedExecutionException() {
+    }
+
+    protected UncheckedExecutionException(@CheckForNull String r1) {
+        super(r1);
+    }
+
+    public UncheckedExecutionException(@CheckForNull String r1, @CheckForNull Throwable r2) {
+        super(r1, r2);
+    }
+
+    public UncheckedExecutionException(@CheckForNull Throwable r1) {
+        super(r1);
+    }
+}

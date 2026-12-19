@@ -1,0 +1,27 @@
+package com.yy.hiyo.channel.plugins.general.party.panel.room;
+
+import com.yy.hiyo.channel.base.bean.f1;
+import kotlin.Unit;
+import kotlin.jvm.functions.Function1;
+import kotlin.jvm.internal.FunctionReferenceImpl;
+import kotlin.jvm.internal.Intrinsics;
+import org.jetbrains.annotations.NotNull;
+
+/* JADX INFO: loaded from: classes7.dex */
+/* synthetic */ class PartyRoomPage$initPartyListView$1$onCreateViewHolder$1 extends FunctionReferenceImpl implements Function1<f1, Unit> {
+    PartyRoomPage$initPartyListView$1$onCreateViewHolder$1(Object r8) {
+        super(1, r8, PartyRoomPage.class, "partyItemOnClicked", "partyItemOnClicked(Lcom/yy/hiyo/channel/base/bean/PartyRoomBean;)V", 0);
+    }
+
+    @Override // kotlin.jvm.functions.Function1
+    public /* bridge */ /* synthetic */ Unit invoke(f1 r1) {
+        invoke2(r1);
+        return Unit.a;
+    }
+
+    /* JADX INFO: renamed from: invoke, reason: avoid collision after fix types in other method */
+    public final void invoke2(@NotNull f1 r2) {
+        Intrinsics.checkNotNullParameter(r2, "p0");
+        PartyRoomPage.Cc((PartyRoomPage) this.receiver, r2);
+    }
+}

@@ -1,0 +1,9 @@
+package com.mcs.aidl;
+
+import android.os.Bundle;
+import android.os.IInterface;
+
+/* JADX INFO: loaded from: classes4.dex */
+public interface c extends IInterface {
+    void q(Bundle r1);
+}

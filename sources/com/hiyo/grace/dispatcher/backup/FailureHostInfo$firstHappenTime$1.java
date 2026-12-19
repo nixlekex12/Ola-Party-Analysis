@@ -1,0 +1,30 @@
+package com.hiyo.grace.dispatcher.backup;
+
+import kotlin.Metadata;
+import kotlin.collections.r;
+import kotlin.jvm.functions.Function0;
+import kotlin.jvm.internal.Lambda;
+import org.jetbrains.annotations.Nullable;
+
+/* JADX INFO: loaded from: classes3.dex */
+@Metadata
+final class FailureHostInfo$firstHappenTime$1 extends Lambda implements Function0<Long> {
+    final /* synthetic */ FailureHostInfo this$0;
+
+    FailureHostInfo$firstHappenTime$1(FailureHostInfo r1) {
+        this.this$0 = r1;
+        super(0);
+    }
+
+    /* JADX WARN: Can't rename method to resolve collision */
+    @Override // kotlin.jvm.functions.Function0
+    @Nullable
+    public final Long invoke() {
+        return (Long) r.j0(FailureHostInfo.b(this.this$0));
+    }
+
+    @Override // kotlin.jvm.functions.Function0
+    public /* bridge */ /* synthetic */ Long invoke() {
+        return invoke();
+    }
+}

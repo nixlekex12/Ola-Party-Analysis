@@ -1,0 +1,62 @@
+package com.google.android.material.transition;
+
+import android.animation.Animator;
+import android.view.View;
+import android.view.ViewGroup;
+import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
+import androidx.transition.b0;
+
+/* JADX INFO: loaded from: classes3.dex */
+public final class MaterialFadeThrough extends MaterialVisibility<FadeThroughProvider> {
+    public MaterialFadeThrough() {
+        super(createPrimaryAnimatorProvider(), createSecondaryAnimatorProvider());
+    }
+
+    private static FadeThroughProvider createPrimaryAnimatorProvider() {
+        return new FadeThroughProvider();
+    }
+
+    private static VisibilityAnimatorProvider createSecondaryAnimatorProvider() {
+        ScaleProvider r0 = new ScaleProvider();
+        r0.setScaleOnDisappear(false);
+        r0.setIncomingStartScale(0.92f);
+        return r0;
+    }
+
+    @Override // com.google.android.material.transition.MaterialVisibility
+    public /* bridge */ /* synthetic */ void addAdditionalAnimatorProvider(@NonNull VisibilityAnimatorProvider r1) {
+        super.addAdditionalAnimatorProvider(r1);
+    }
+
+    @Override // com.google.android.material.transition.MaterialVisibility
+    public /* bridge */ /* synthetic */ void clearAdditionalAnimatorProvider() {
+        super.clearAdditionalAnimatorProvider();
+    }
+
+    @Override // com.google.android.material.transition.MaterialVisibility
+    @Nullable
+    public /* bridge */ /* synthetic */ VisibilityAnimatorProvider getSecondaryAnimatorProvider() {
+        return super.getSecondaryAnimatorProvider();
+    }
+
+    @Override // com.google.android.material.transition.MaterialVisibility, androidx.transition.Visibility
+    public /* bridge */ /* synthetic */ Animator onAppear(ViewGroup r1, View r2, b0 r3, b0 r4) {
+        return super.onAppear(r1, r2, r3, r4);
+    }
+
+    @Override // com.google.android.material.transition.MaterialVisibility, androidx.transition.Visibility
+    public /* bridge */ /* synthetic */ Animator onDisappear(ViewGroup r1, View r2, b0 r3, b0 r4) {
+        return super.onDisappear(r1, r2, r3, r4);
+    }
+
+    @Override // com.google.android.material.transition.MaterialVisibility
+    public /* bridge */ /* synthetic */ boolean removeAdditionalAnimatorProvider(@NonNull VisibilityAnimatorProvider r1) {
+        return super.removeAdditionalAnimatorProvider(r1);
+    }
+
+    @Override // com.google.android.material.transition.MaterialVisibility
+    public /* bridge */ /* synthetic */ void setSecondaryAnimatorProvider(@Nullable VisibilityAnimatorProvider r1) {
+        super.setSecondaryAnimatorProvider(r1);
+    }
+}

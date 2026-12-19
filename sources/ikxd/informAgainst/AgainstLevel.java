@@ -1,0 +1,65 @@
+package ikxd.informAgainst;
+
+import com.squareup.wire.ProtoAdapter;
+import com.squareup.wire.WireEnum;
+
+/* JADX INFO: loaded from: classes10.dex */
+public final enum AgainstLevel extends Enum<AgainstLevel> implements WireEnum {
+    private static final /* synthetic */ AgainstLevel[] $VALUES = null;
+    public static final ProtoAdapter<AgainstLevel> ADAPTER = null;
+    public static final AgainstLevel AL_NONE = null;
+    public static final AgainstLevel AL_R1 = null;
+    public static final AgainstLevel AL_R2 = null;
+    public static final AgainstLevel AL_R3 = null;
+    public static final AgainstLevel UNRECOGNIZED = null;
+    private final int value;
+
+    static {
+        AgainstLevel r0 = new AgainstLevel("AL_NONE", 0, 0);
+        AL_NONE = r0;
+        AgainstLevel r1 = new AgainstLevel("AL_R1", 1, 1);
+        AL_R1 = r1;
+        AgainstLevel r3 = new AgainstLevel("AL_R2", 2, 2);
+        AL_R2 = r3;
+        AgainstLevel r5 = new AgainstLevel("AL_R3", 3, 3);
+        AL_R3 = r5;
+        AgainstLevel r7 = new AgainstLevel("UNRECOGNIZED", 4, -1);
+        UNRECOGNIZED = r7;
+        $VALUES = new AgainstLevel[]{r0, r1, r3, r5, r7};
+        ADAPTER = ProtoAdapter.newEnumAdapter(AgainstLevel.class);
+    }
+
+    private AgainstLevel(String r1, int r2, int r3) {
+        super(r1, r2);
+        this.value = r3;
+    }
+
+    public static AgainstLevel fromValue(int r1) {
+        if (r1 == 0) goto L18;
+        if (r1 == 1) goto L16;
+        if (r1 == 2) goto L14;
+        if (r1 == 3) goto L12;
+        return UNRECOGNIZED;
+    L12:
+        return AL_R3;
+    L14:
+        return AL_R2;
+    L16:
+        return AL_R1;
+    L18:
+        return AL_NONE;
+    }
+
+    public static AgainstLevel valueOf(String r1) {
+        return (AgainstLevel) Enum.valueOf(AgainstLevel.class, r1);
+    }
+
+    public static AgainstLevel[] values() {
+        return (AgainstLevel[]) $VALUES.clone();
+    }
+
+    @Override // com.squareup.wire.WireEnum
+    public int getValue() {
+        return this.value;
+    }
+}

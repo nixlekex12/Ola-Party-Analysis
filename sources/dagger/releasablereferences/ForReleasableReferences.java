@@ -1,0 +1,18 @@
+package dagger.releasablereferences;
+
+import dagger.internal.GwtIncompatible;
+import java.lang.annotation.Documented;
+import java.lang.annotation.ElementType;
+import java.lang.annotation.Retention;
+import java.lang.annotation.RetentionPolicy;
+import java.lang.annotation.Target;
+import javax.inject.Qualifier;
+
+/* JADX INFO: loaded from: classes10.dex */
+@GwtIncompatible
+@Target({ElementType.FIELD, ElementType.PARAMETER, ElementType.METHOD})
+@Qualifier
+@Documented
+@Retention(RetentionPolicy.RUNTIME)
+public @interface ForReleasableReferences {
+}

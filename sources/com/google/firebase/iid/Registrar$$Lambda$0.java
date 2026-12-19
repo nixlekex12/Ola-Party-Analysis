@@ -1,0 +1,21 @@
+package com.google.firebase.iid;
+
+import com.google.firebase.components.ComponentContainer;
+import com.google.firebase.components.ComponentFactory;
+
+/* JADX INFO: loaded from: classes2.dex */
+final /* synthetic */ class Registrar$$Lambda$0 implements ComponentFactory {
+    static final ComponentFactory $instance = null;
+
+    static {
+        $instance = new Registrar$$Lambda$0();
+    }
+
+    private Registrar$$Lambda$0() {
+    }
+
+    @Override // com.google.firebase.components.ComponentFactory
+    public Object create(ComponentContainer r1) {
+        return Registrar.lambda$getComponents$0$Registrar(r1);
+    }
+}

@@ -1,0 +1,21 @@
+package com.alibaba.sdk.android.oss.exception;
+
+import java.io.IOException;
+
+/* JADX INFO: loaded from: classes.dex */
+public class InconsistentException extends IOException {
+    private Long clientChecksum;
+    private String requestId;
+    private Long serverChecksum;
+
+    public InconsistentException(Long r1, Long r2, String r3) {
+        this.clientChecksum = r1;
+        this.serverChecksum = r2;
+        this.requestId = r3;
+    }
+
+    @Override // java.lang.Throwable
+    public String getMessage() {
+        return "InconsistentException: inconsistent object\n[RequestId]: " + this.requestId + "\n[ClientChecksum]: " + this.clientChecksum + "\n[ServerChecksum]: " + this.serverChecksum;
+    }
+}

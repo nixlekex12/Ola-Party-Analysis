@@ -1,0 +1,60 @@
+package com.yy.hiyo.channel.base;
+
+import android.graphics.Bitmap;
+import kotlin.jvm.internal.Intrinsics;
+import okio.Segment;
+import org.jetbrains.annotations.NotNull;
+import org.jetbrains.annotations.Nullable;
+
+/* JADX INFO: loaded from: classes6.dex */
+public final class y {
+    private androidx.collection.f<String, Bitmap> a;
+
+    public static final class a extends androidx.collection.f<String, Bitmap> {
+        a(int r1) {
+            super(r1);
+        }
+
+        protected int a(@NotNull String r2, @NotNull Bitmap r3) {
+            Intrinsics.checkNotNullParameter(r2, "key");
+            Intrinsics.checkNotNullParameter(r3, "bitmap");
+            return r3.getByteCount() / Segment.SHARE_MINIMUM;
+        }
+
+        @Override // androidx.collection.f
+        public /* bridge */ /* synthetic */ int sizeOf(String r1, Bitmap r2) {
+            return a(r1, r2);
+        }
+    }
+
+    public y() {
+    }
+
+    public final void a(@NotNull String r2, @NotNull Bitmap r3) {
+        Intrinsics.checkNotNullParameter(r2, "key");
+        Intrinsics.checkNotNullParameter(r3, "bitmap");
+        if (b(r2) != null) goto L9;
+        androidx.collection.f<String, Bitmap> r0 = this.a;
+        if (r0 != null) goto L7;
+        Intrinsics.x("memoryCache");
+        r0 = null;
+    L7:
+        r0.put(r2, r3);
+        return;
+    }
+
+    @Nullable
+    public final Bitmap b(@NotNull String r2) {
+        Intrinsics.checkNotNullParameter(r2, "key");
+        androidx.collection.f<String, Bitmap> r0 = this.a;
+        if (r0 != null) goto L6;
+        Intrinsics.x("memoryCache");
+        r0 = null;
+    L6:
+        return r0.get(r2);
+    }
+
+    public final void c() {
+        this.a = new a(((int) (Runtime.getRuntime().maxMemory() / ((long) Segment.SHARE_MINIMUM))) / 32);
+    }
+}

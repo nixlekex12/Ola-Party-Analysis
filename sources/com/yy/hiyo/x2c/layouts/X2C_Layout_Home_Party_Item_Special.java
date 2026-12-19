@@ -1,0 +1,163 @@
+package com.yy.hiyo.x2c.layouts;
+
+import android.content.Context;
+import android.content.res.Resources;
+import android.graphics.Color;
+import android.text.TextUtils;
+import android.util.TypedValue;
+import android.view.View;
+import android.view.ViewGroup;
+import android.widget.FrameLayout;
+import android.widget.ImageView;
+import androidx.constraintlayout.widget.ConstraintLayout;
+import androidx.constraintlayout.widget.Group;
+import com.live.party.R;
+import com.yy.appbase.ui.widget.RadiusCardView;
+import com.yy.base.imageloader.view.RecycleImageView;
+import com.yy.base.memoryrecycle.views.YYFrameLayout;
+import com.yy.base.memoryrecycle.views.YYTextView;
+import com.yy.base.memoryrecycle.views.YYView;
+import com.yy.hiyo.gamelist.home.adapter.item.room.l;
+import com.yy.hiyo.x2c.IViewGenerator;
+import com.yy.weight.image.CircleImageView;
+
+/* JADX INFO: loaded from: classes9.dex */
+public class X2C_Layout_Home_Party_Item_Special implements IViewGenerator {
+    public X2C_Layout_Home_Party_Item_Special() {
+    }
+
+    @Override // com.yy.hiyo.x2c.IViewGenerator
+    public View createView(Context r17, ViewGroup r18) {
+        Resources r1 = r17.getResources();
+        l r2 = (l) r18;
+        ViewGroup.LayoutParams r3 = new ViewGroup.LayoutParams(-2, -2);
+        r2.setClipChildren(false);
+        r2.setClipToPadding(false);
+        r2.setLayoutParams(r3);
+        RadiusCardView r4 = new RadiusCardView(r17);
+        ConstraintLayout.LayoutParams r6 = new ConstraintLayout.LayoutParams((int) TypedValue.applyDimension(1, 130.0f, r1.getDisplayMetrics()), (int) TypedValue.applyDimension(1, 101.0f, r1.getDisplayMetrics()));
+        r4.setId(R.id.cvItemBg);
+        r4.setCardElevation(0.0f);
+        r6.q = 0;
+        r6.s = 0;
+        r6.h = 0;
+        r4.b((int) TypedValue.applyDimension(1, 8.0f, r1.getDisplayMetrics()), (int) TypedValue.applyDimension(1, 8.0f, r1.getDisplayMetrics()), 0.0f, 0.0f);
+        r6.c();
+        r4.setLayoutParams(r6);
+        r2.addView(r4);
+        RecycleImageView r7 = new RecycleImageView(r17);
+        FrameLayout.LayoutParams r10 = new FrameLayout.LayoutParams(-1, -1);
+        r7.setId(R.id.ivItemBg);
+        r7.setScaleType(ImageView.ScaleType.CENTER_CROP);
+        r7.setAlpha(0.65f);
+        r10.gravity = 17;
+        r7.setLayoutParams(r10);
+        r4.addView(r7);
+        RecycleImageView r8 = new RecycleImageView(r17);
+        FrameLayout.LayoutParams r11 = new FrameLayout.LayoutParams(-1, -1);
+        r8.setId(R.id.ivItemType);
+        r8.setScaleType(ImageView.ScaleType.CENTER_CROP);
+        r11.gravity = 17;
+        r8.setLayoutParams(r11);
+        r4.addView(r8);
+        View r9 = new YYView(r17);
+        FrameLayout.LayoutParams r12 = new FrameLayout.LayoutParams((int) TypedValue.applyDimension(1, 54.0f, r1.getDisplayMetrics()), (int) TypedValue.applyDimension(1, 54.0f, r1.getDisplayMetrics()));
+        r9.setId(R.id.vItemShape);
+        r9.setBackgroundResource(R.drawable.bg_white_oval);
+        r12.gravity = 17;
+        r9.setLayoutParams(r12);
+        r4.addView(r9);
+        CircleImageView r13 = new CircleImageView(r17);
+        FrameLayout.LayoutParams r14 = new FrameLayout.LayoutParams((int) TypedValue.applyDimension(1, 50.0f, r1.getDisplayMetrics()), (int) TypedValue.applyDimension(1, 50.0f, r1.getDisplayMetrics()));
+        r13.setId(R.id.ivItemAvatar);
+        r13.setScaleType(ImageView.ScaleType.CENTER_CROP);
+        r14.gravity = 17;
+        r13.setLayoutParams(r14);
+        r4.addView(r13);
+        YYTextView r5 = new YYTextView(r17);
+        ConstraintLayout.LayoutParams r15 = new ConstraintLayout.LayoutParams(-2, -2);
+        r5.setId(R.id.tvItemLabel);
+        r5.setGravity(16);
+        r5.setTextColor(r1.getColor(R.color.white));
+        r5.setTextSize(1, 8.0f);
+        r5.setBackgroundColor(Color.parseColor("#33000000"));
+        r15.h = R.id.cvItemBg;
+        r15.q = R.id.cvItemBg;
+        r5.setRadius(0.0f);
+        r5.setRadius((int) TypedValue.applyDimension(1, 8.0f, r1.getDisplayMetrics()), 0.0f, (int) TypedValue.applyDimension(1, 8.0f, r1.getDisplayMetrics()), 0.0f);
+        r15.c();
+        r5.setLayoutParams(r15);
+        r2.addView(r5);
+        r5.setPaddingRelative((int) TypedValue.applyDimension(1, 18.0f, r1.getDisplayMetrics()), (int) TypedValue.applyDimension(1, 2.0f, r1.getDisplayMetrics()), (int) TypedValue.applyDimension(1, 5.0f, r1.getDisplayMetrics()), (int) TypedValue.applyDimension(1, 2.0f, r1.getDisplayMetrics()));
+        View r16 = new RecycleImageView(r17);
+        ConstraintLayout.LayoutParams r19 = new ConstraintLayout.LayoutParams((int) TypedValue.applyDimension(1, 10.0f, r1.getDisplayMetrics()), (int) TypedValue.applyDimension(1, 10.0f, r1.getDisplayMetrics()));
+        r16.setId(R.id.ivItemLabel);
+        r19.setMarginStart((int) TypedValue.applyDimension(1, 5.0f, r1.getDisplayMetrics()));
+        r19.k = R.id.tvItemLabel;
+        r19.q = R.id.tvItemLabel;
+        r19.h = R.id.tvItemLabel;
+        r19.c();
+        r16.setLayoutParams(r19);
+        r2.addView(r16);
+        Group r20 = new Group(r17);
+        ConstraintLayout.LayoutParams r21 = new ConstraintLayout.LayoutParams(-2, -2);
+        r20.setId(R.id.groupItemLabel);
+        r20.setVisibility(8);
+        r20.setReferencedIds(new int[]{R.id.tvItemLabel, R.id.ivItemLabel});
+        r21.c();
+        r20.setLayoutParams(r21);
+        r2.addView(r20);
+        YYFrameLayout r22 = new YYFrameLayout(r17);
+        ConstraintLayout.LayoutParams r23 = new ConstraintLayout.LayoutParams(0, -2);
+        r22.setClipToPadding(false);
+        r22.setClipChildren(false);
+        r23.i = R.id.cvItemBg;
+        r23.k = 0;
+        r23.q = 0;
+        r23.s = 0;
+        r23.c();
+        r22.setLayoutParams(r23);
+        r2.addView(r22);
+        YYTextView r24 = new YYTextView(r17);
+        FrameLayout.LayoutParams r110 = new FrameLayout.LayoutParams(-1, -2);
+        r24.setId(R.id.tvItemName);
+        r24.setMinimumHeight((int) TypedValue.applyDimension(1, 59.0f, r1.getDisplayMetrics()));
+        r24.setGravity(17);
+        r24.setTextColor(r1.getColor(R.color.black_333333));
+        r24.setTextSize(2, 12.0f);
+        r24.setMaxLines(2);
+        r24.setEllipsize(TextUtils.TruncateAt.END);
+        r24.setBackgroundResource(R.drawable.bottom_shadow);
+        r24.setIncludeFontPadding(false);
+        r110.setMarginStart((int) TypedValue.applyDimension(1, -3.0f, r1.getDisplayMetrics()));
+        r110.setMarginEnd((int) TypedValue.applyDimension(1, -3.0f, r1.getDisplayMetrics()));
+        r110.bottomMargin = (int) TypedValue.applyDimension(1, -5.0f, r1.getDisplayMetrics());
+        r24.setLayoutParams(r110);
+        r22.addView(r24);
+        r24.setPaddingRelative((int) TypedValue.applyDimension(1, 10.0f, r1.getDisplayMetrics()), (int) TypedValue.applyDimension(1, 13.0f, r1.getDisplayMetrics()), (int) TypedValue.applyDimension(1, 10.0f, r1.getDisplayMetrics()), (int) TypedValue.applyDimension(1, 12.0f, r1.getDisplayMetrics()));
+        YYTextView r25 = new YYTextView(r17);
+        ConstraintLayout.LayoutParams r0 = new ConstraintLayout.LayoutParams(-2, -2);
+        r25.setId(R.id.tvItemOnline);
+        r25.setGravity(17);
+        r25.setIncludeFontPadding(false);
+        r25.setTextColor(r1.getColor(R.color.white));
+        r25.setTextSize(2, 12.0f);
+        r25.setCompoundDrawablePadding((int) TypedValue.applyDimension(1, 2.0f, r1.getDisplayMetrics()));
+        r25.setCompoundDrawablesRelativeWithIntrinsicBounds(R.drawable.ic_channel_list_channel_member, 0, 0, 0);
+        r25.setBackgroundResource(R.drawable.bg_home_channel_online_chat);
+        r0.i = R.id.cvItemBg;
+        r0.q = R.id.cvItemBg;
+        r0.s = R.id.cvItemBg;
+        r0.k = R.id.cvItemBg;
+        r0.c();
+        r25.setLayoutParams(r0);
+        r2.addView(r25);
+        r25.setPaddingRelative((int) TypedValue.applyDimension(1, 10.0f, r1.getDisplayMetrics()), (int) TypedValue.applyDimension(1, 3.0f, r1.getDisplayMetrics()), (int) TypedValue.applyDimension(1, 10.0f, r1.getDisplayMetrics()), (int) TypedValue.applyDimension(1, 3.0f, r1.getDisplayMetrics()));
+        return r2;
+    }
+
+    @Override // com.yy.hiyo.x2c.IViewGenerator
+    public boolean needAboveAPI21() {
+        return false;
+    }
+}

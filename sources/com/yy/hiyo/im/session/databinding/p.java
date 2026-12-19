@@ -1,0 +1,36 @@
+package com.yy.hiyo.im.session.databinding;
+
+import android.view.View;
+import androidx.annotation.NonNull;
+import androidx.databinding.Bindable;
+import androidx.databinding.ViewDataBinding;
+import com.yy.base.memoryrecycle.views.YYImageView;
+import com.yy.base.memoryrecycle.views.YYRelativeLayout;
+import com.yy.base.memoryrecycle.views.YYTextView;
+
+/* JADX INFO: loaded from: classes8.dex */
+public abstract class p extends ViewDataBinding {
+
+    @NonNull
+    public final YYRelativeLayout A;
+
+    @NonNull
+    public final YYImageView B;
+
+    @NonNull
+    public final YYImageView C;
+
+    @NonNull
+    public final YYTextView D;
+
+    @Bindable
+    protected com.yy.hiyo.im.session.model.m E;
+
+    protected p(Object r1, View r2, int r3, YYRelativeLayout r4, YYImageView r5, YYImageView r6, YYTextView r7) {
+        super(r1, r2, r3);
+        this.A = r4;
+        this.B = r5;
+        this.C = r6;
+        this.D = r7;
+    }
+}

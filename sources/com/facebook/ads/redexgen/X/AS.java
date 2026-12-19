@@ -1,0 +1,18 @@
+package com.facebook.ads.redexgen.X;
+
+/* JADX INFO: loaded from: assets/audience_network.dex */
+public final class AS {
+    public int A00;
+    public int A01;
+    public int A02;
+
+    public AS() {
+        this.A00 = 0;
+        this.A01 = 0;
+        this.A02 = 1;
+    }
+
+    public final AT A00() {
+        return new AT(this.A00, this.A01, this.A02, null);
+    }
+}

@@ -1,0 +1,38 @@
+package com.yy.hiyo.channel.plugins.voiceroom.base.partytips;
+
+import kotlin.jvm.functions.Function0;
+import kotlin.jvm.internal.Intrinsics;
+import kotlin.jvm.internal.Lambda;
+import org.jetbrains.annotations.Nullable;
+
+/* JADX INFO: loaded from: classes7.dex */
+final class PartyTipsPresenter$delayTask$2 extends Lambda implements Function0<Runnable> {
+    final /* synthetic */ PartyTipsPresenter this$0;
+
+    PartyTipsPresenter$delayTask$2(PartyTipsPresenter r1) {
+        this.this$0 = r1;
+        super(0);
+    }
+
+    public static /* synthetic */ void a(PartyTipsPresenter r0) {
+        invoke$lambda$0(r0);
+    }
+
+    private static final void invoke$lambda$0(PartyTipsPresenter r1) {
+        Intrinsics.checkNotNullParameter(r1, "this$0");
+        PartyTipsPresenter.mf(r1);
+    }
+
+    @Override // kotlin.jvm.functions.Function0
+    public /* bridge */ /* synthetic */ Runnable invoke() {
+        return invoke2();
+    }
+
+    @Override // kotlin.jvm.functions.Function0
+    @Nullable
+    /* JADX INFO: renamed from: invoke, reason: avoid collision after fix types in other method */
+    public final Runnable invoke2() {
+        final PartyTipsPresenter r0 = this.this$0;
+        return new d(r0);
+    }
+}
